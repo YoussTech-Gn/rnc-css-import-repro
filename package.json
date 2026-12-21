@@ -1,0 +1,16 @@
+{
+  "name": "rnc-css-import-repro",
+  "private": true,
+  "version": "1.0.0",
+  "description": "import './global.css' fails with TS2882 under TypeScript 6",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@types/react": "19.2.18",
+    "react": "19.2.3",
+    "react-native": "0.86.2",
+    "react-native-css": "3.0.7",
+    "typescript": "6.0.3"
+  }
+}
